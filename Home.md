@@ -24,5 +24,15 @@ Buscar la imagen/fichero que quieres subir.
 En Code: Bajo Quick Setup, ver: Get started by creating a new file o uploading an existing file. Clicar ahí. Arrastrar el fichero o subir. Commit changes. El reposioorio de código es distinto ahora y ahora aparece en la esquina sup. izda. un botón para Add file > Upload file. 
 
 
+# Enlace a un mail
 
+Entre corchetes el texto mostrado en la página y a continuación, entre paréntesis y sin añadir espacio el correo al que va el texto mostrado.
 
+[aquí el texto ](mailto:cristina.cuea@gmail.com)
+
+[google](www.google.es)
+
+# Tabla de contenidos
+
+1. [Topic title](#Encabezado-1)
+2. [sub topic](##Encabezado-2)
