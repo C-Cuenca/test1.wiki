@@ -21,7 +21,8 @@ Ficheros
 Ir a la página de Código.
 Si es la primera vez que usas el repositorio, nunca has añadido nada
 Buscar la imagen/fichero que quieres subir. 
-En Code: Bajo Quick Setup, ver: Get started by creating a new file o uploading an existing file. Clicar ahí. Arrastrar el fichero o subir. Commit changes. El reposioorio de código es distinto ahora y ahora aparece en la esquina sup. izda. un botón para Add file > Upload file. 
+En Code: Bajo Quick Setup, ver: Get started by creating a new file o uploading an existing file. Clicar ahí. Arrastrar el fichero o subir. Commit changes. El repositorio de código es distinto ahora y ahora aparece en la esquina sup. izda. un botón para Add file > Upload file. 
+
 
 
 # Enlace a un mail
